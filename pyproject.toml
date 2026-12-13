@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icsq"
+version = "1.0.0"
+description = "Query iCalendar (.ics) files: list, filter, export, find conflicts, summarize"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+dependencies = []
+
+[project.scripts]
+icsq = "icsq.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["icsq*"]
